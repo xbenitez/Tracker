@@ -1,0 +1,575 @@
+{
+ "exportedAt": "2026-12-01",
+ "cards": [
+  {
+   "achievement": "",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2027-07-31",
+   "labels": [],
+   "notes": "",
+   "order": 1000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P0",
+   "start": "2026-09-14",
+   "status": "Completado",
+   "title": "Cultura Klaunch - Los docentes de Costa no tienen la vision requierida para impuslar proyectos de nivel alto en Klaunch",
+   "updatedAt": 1796165679458,
+   "id": "t01",
+   "evidence": []
+  },
+  {
+   "achievement": "Por definir",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "https://canva.link/30koht2tzmihigh",
+   "end": "2027-05-28",
+   "labels": [],
+   "notes": "",
+   "order": 2000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2027-05-24",
+   "status": "Completado",
+   "title": "Klaunch semifinales",
+   "updatedAt": 1796165679458,
+   "id": "t02",
+   "evidence": []
+  },
+  {
+   "achievement": "Se ejecuta en Mayo 2027",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2027-01-11",
+   "labels": [],
+   "notes": "",
+   "order": 3000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P1",
+   "start": "2026-09-14",
+   "status": "Completado",
+   "title": "Estructura de Mentorías con equipo klaunch",
+   "updatedAt": 1796165679458,
+   "id": "t03",
+   "evidence": []
+  },
+  {
+   "achievement": "Gestionar alianzas",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-13",
+   "labels": [],
+   "notes": "Enviar a Legal para revision Contrato",
+   "order": 1000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P1",
+   "start": "2026-09-21",
+   "status": "En curso",
+   "title": "Google certificacion Kruger School",
+   "updatedAt": 1796165679458,
+   "id": "t04",
+   "evidence": []
+  },
+  {
+   "achievement": "KPI 200 estudiantes con MVP",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    },
+    {
+     "at": 1796165815823,
+     "by": null,
+     "text": "movió la tarjeta de En curso a Completado"
+    },
+    {
+     "at": 1796165822315,
+     "by": null,
+     "text": "movió la tarjeta de Completado a En curso"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-27",
+   "labels": [],
+   "notes": "",
+   "order": 3500,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-09-14",
+   "status": "En curso",
+   "title": "Prototipo cerrando el primer trimestre",
+   "updatedAt": 1796165822315,
+   "id": "t05",
+   "evidence": []
+  },
+  {
+   "achievement": "",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-10-31",
+   "labels": [],
+   "notes": "",
+   "order": 3000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-10-05",
+   "status": "En curso",
+   "title": "AWS Inicativa",
+   "updatedAt": 1796165679458,
+   "id": "t06",
+   "evidence": []
+  },
+  {
+   "achievement": "Gestionado con Andrea",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-18",
+   "labels": [],
+   "notes": "",
+   "order": 4000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-11-09",
+   "status": "Completado",
+   "title": "Satillana - Iniciativas Klaunch",
+   "updatedAt": 1796165679458,
+   "id": "t07",
+   "evidence": []
+  },
+  {
+   "achievement": "Propuesta de silabo Virtual",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2027-02-01",
+   "labels": [],
+   "notes": "",
+   "order": 1000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P3",
+   "start": "2026-10-30",
+   "status": "Sin comenzar",
+   "title": "Klaunch - virtual",
+   "updatedAt": 1796165679458,
+   "id": "t08",
+   "evidence": []
+  },
+  {
+   "achievement": "",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-20",
+   "labels": [],
+   "notes": "Valor verificado - 9k por toda la propuesta",
+   "order": 4000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-09-28",
+   "status": "En curso",
+   "title": "Verificar creditos Google que sirvan en certificaciones",
+   "updatedAt": 1796165679458,
+   "id": "t09",
+   "evidence": []
+  },
+  {
+   "achievement": "",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-12-31",
+   "labels": [],
+   "notes": "Mejorar Diseño Humanizado",
+   "order": 2000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P3",
+   "start": "2026-11-05",
+   "status": "Sin comenzar",
+   "title": "Distintivos Klaunch",
+   "updatedAt": 1796165679458,
+   "id": "t10",
+   "evidence": []
+  },
+  {
+   "achievement": "Se debe coordinar logística - Jorge, Cristian, Diego",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-27",
+   "labels": [],
+   "notes": "325 usd costo de la certificación",
+   "order": 5000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-11-23",
+   "status": "Completado",
+   "title": "Certificación Lego Education",
+   "updatedAt": 1796165679458,
+   "id": "t11",
+   "evidence": []
+  },
+  {
+   "achievement": "",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-11",
+   "labels": [],
+   "notes": "Enviar informacion a Erni de Estructura de Challange",
+   "order": 6000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P0",
+   "start": "2026-11-04",
+   "status": "Completado",
+   "title": "Flavor Challnage",
+   "updatedAt": 1796165679458,
+   "id": "t12",
+   "evidence": []
+  },
+  {
+   "achievement": "Propuesta de nueva version Klaunch aimplementarce 2027",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2027-05-31",
+   "labels": [],
+   "notes": "",
+   "order": 5000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-11-04",
+   "status": "En curso",
+   "title": "kLAUNCH 3.0",
+   "updatedAt": 1796165679458,
+   "id": "t13",
+   "evidence": []
+  },
+  {
+   "achievement": "Seenvio email con propuesta para motivar el Oficio",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-10-14",
+   "labels": [],
+   "notes": "",
+   "order": 7000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P1",
+   "start": "2026-10-14",
+   "status": "Completado",
+   "title": "Ministerio de Educación - propuesta",
+   "updatedAt": 1796165679458,
+   "id": "t14",
+   "evidence": []
+  },
+  {
+   "achievement": "Aprobar presupuesto por Angie",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-11",
+   "labels": [],
+   "notes": "",
+   "order": 6000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2026-11-04",
+   "status": "En curso",
+   "title": "Presupusto Klaunch Finals",
+   "updatedAt": 1796165679458,
+   "id": "t15",
+   "evidence": []
+  },
+  {
+   "achievement": "Nuevas MAterias intergradas",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2027-07-31",
+   "labels": [],
+   "notes": "",
+   "order": 3000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P2",
+   "start": "2027-01-04",
+   "status": "Sin comenzar",
+   "title": "Materias Klaunch - Pathway",
+   "updatedAt": 1796165679458,
+   "id": "t16",
+   "evidence": []
+  },
+  {
+   "achievement": "40 participantes / 46 el primer dis ",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-27",
+   "labels": [],
+   "notes": "",
+   "order": 8000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P0",
+   "start": "2026-11-16",
+   "status": "Completado",
+   "title": "Feria de Emprendimiento",
+   "updatedAt": 1796166811637,
+   "id": "t17",
+   "evidence": []
+  },
+  {
+   "achievement": "3 optativas asiganadas a Klaunch",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-12-31",
+   "labels": [],
+   "notes": "",
+   "order": 4000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P1",
+   "start": "2026-12-01",
+   "status": "Sin comenzar",
+   "title": "Asignacion de Optativas Klaunch",
+   "updatedAt": 1796165679458,
+   "id": "t18",
+   "evidence": []
+  },
+  {
+   "achievement": "",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "",
+   "labels": [],
+   "notes": "",
+   "order": 5000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P0",
+   "start": "",
+   "status": "Sin comenzar",
+   "title": "Segundo Challange",
+   "updatedAt": 1796165679458,
+   "id": "t19",
+   "evidence": []
+  },
+  {
+   "achievement": "20 Proyectos",
+   "activity": [
+    {
+     "at": 1796165679458,
+     "by": null,
+     "text": "importó la tarea desde la hoja de seguimiento 2026-2027"
+    }
+   ],
+   "archived": false,
+   "board": "tracker",
+   "checklist": [],
+   "comments": [],
+   "createdAt": 1796165679458,
+   "deliverable": "",
+   "end": "2026-11-30",
+   "labels": [],
+   "notes": "",
+   "order": 9000,
+   "owner": "Xavier Fernando Benítez Mejía",
+   "priority": "P0",
+   "start": "2026-11-11",
+   "status": "Completado",
+   "title": "Banco de Proyecots",
+   "updatedAt": 1796165679458,
+   "id": "t20",
+   "evidence": []
+  }
+ ]
+}

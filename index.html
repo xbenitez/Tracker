@@ -104,6 +104,7 @@ td.ttl{min-width:220px}
 .views{display:flex;gap:2px;background:var(--list);border-radius:8px;padding:3px}
 .views button{border:0;background:none;padding:5px 10px;border-radius:6px;color:var(--muted);font-weight:500}
 .views button[aria-pressed="true"]{background:var(--card);color:var(--fg);box-shadow:var(--shadow)}
+.seedbox{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--warn-bg);color:var(--warn-fg);border-radius:9px;padding:6px 8px 6px 12px;font-weight:500}
 .status-note{font-size:12.5px;color:var(--muted)}
 
 /* Board */
@@ -478,6 +479,12 @@ function renderBar(){
   STATUSES.forEach(s=>bar.append(h("div",{class:"stat"},h("span",{class:"statpill",style:"background:"+STATUS_COLOR[s],text:counts[s]}),h("span",{text:s}))));
   const od=h("div",{class:"stat"+(overdue?" bad":"")},h("button",{title:"Ver solo vencidas",onclick:()=>{S.filters.due = S.filters.due==="overdue"?"all":"overdue"; render();}},h("b",{text:overdue}),h("span",{text:overdue===1?"vencida":"vencidas"})));
   bar.append(od);
+  if (!all.length && S.loaded){
+    const box=h("div",{class:"seedbox"},h("span",{text:"El tablero está vacío."}));
+    if (S.seedAvail) box.append(h("button",{class:"btn",onclick:loadSeed},"Cargar tareas Klaunch 2026-2027"));
+    box.append(h("button",{class:"btn ghost",onclick:importPick},"Importar respaldo (.json)"));
+    bar.append(box);
+  }
   bar.append(h("div",{class:"spacer"}));
   if (S.mode==="local") bar.append(h("span",{class:"status-note",text:"Modo local: los cambios se guardan solo en este navegador."}));
   const views=h("div",{class:"views"},
@@ -709,12 +716,21 @@ function morePop(){
     h("button",{onclick:()=>{closePop(); importPick();}},"Importar respaldo (.json)",h("small",{text:"Carga las tareas de un respaldo en este tablero"})),
     (user && user.signOut) ? h("button",{onclick:()=>{closePop(); user.signOut();}},"Cerrar sesión",h("small",{text:S.meName||""})) : null)]);
 }
+async function loadSeed(){
+  try{ const r=await fetch("datos-iniciales.json",{cache:"no-store"}); if(!r.ok) throw 0; importCards((await r.json()).cards); }
+  catch(e){ toast("No se encontró el archivo datos-iniciales.json."); }
+}
 function importPick(){
   const inp=h("input",{type:"file",accept:".json,application/json",hidden:true}); document.body.append(inp);
   inp.addEventListener("change",async()=>{
     const f=inp.files[0]; inp.remove(); if(!f) return;
     let data; try{ data=JSON.parse(await f.text()); }catch(e){ toast("El archivo no es un respaldo válido."); return; }
-    const cards=Array.isArray(data&&data.cards)?data.cards:null; if(!cards){ toast("El archivo no contiene tareas."); return; }
+    importCards(data&&data.cards);
+  });
+  inp.click();
+}
+function importCards(cards){
+    if(!Array.isArray(cards)){ toast("El archivo no contiene tareas."); return; }
     let n=0;
     for (const raw of cards){
       if(!raw||typeof raw!=="object"||!raw.id||raw.board!=="tracker") continue;
@@ -726,8 +742,6 @@ function importPick(){
     }
     if (S.mode==="local") localSave();
     render(); toast(`Se importaron ${n} tareas.`);
-  });
-  inp.click();
 }
 
 // ---------- modal ----------
@@ -1098,6 +1112,7 @@ function startLocal(){
 }
 (async function boot(){
   render();
+  if (location.protocol.startsWith("http") && !/claude\.ai|claudeusercontent/.test(location.hostname)) fetch("datos-iniciales.json",{method:"HEAD",cache:"no-store"}).then(r=>{ S.seedAvail=r.ok; if(S.loaded) render(); }).catch(()=>{});
   const c = window.claude;
   if (!c || !c.use){ startLocal(); return; }
   const [d,u,dl,as] = await Promise.all([c.use("db").catch(()=>null), c.use("user").catch(()=>null), c.use("downloads").catch(()=>null), c.use("assets").catch(()=>null)]);
