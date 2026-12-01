@@ -1,0 +1,23 @@
+rules_version = '2';
+// Usa la misma lista de correos o dominio que en firestore.rules.
+service firebase.storage {
+  match /b/{bucket}/o {
+    function allowed() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && (
+          request.auth.token.email in [
+            "xbenitez72@gmail.com",
+            "xavier@krugerschool.edu.ec",
+            "ernesto@krugerschool.edu.ec",
+            "magaly@krugerschool.edu.ec"
+          ]
+          // || request.auth.token.email.matches('.*@krugerschool[.]edu[.]ec$')
+        );
+    }
+    match /evidencias/{fileId} {
+      allow read, delete: if allowed();
+      allow create: if allowed() && request.resource.size < 20 * 1024 * 1024;
+    }
+  }
+}

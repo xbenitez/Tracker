@@ -44,12 +44,15 @@ viven en **Firebase** (Firestore, Storage y Authentication con Google).
 > GitHub Pages en repositorios privados requiere un plan de pago de GitHub. Con un repositorio público el código
 > es visible, pero los datos no: están protegidos por las reglas de Firebase y el inicio de sesión.
 
-### 4. Pasar los datos del tablero actual
-1. En el tablero de Claude: **Exportar › Respaldo completo (.json)**.
-2. En la nueva web, ya con sesión iniciada: **Exportar › Importar respaldo (.json)**.
+### 4. Cargar las tareas
+La primera vez que entres, el tablero estará vacío y mostrará el botón **Cargar tareas Klaunch 2026-2027**.
+Ese botón carga las 20 tareas del archivo `datos-iniciales.json`, con estados, fechas, responsables y subtareas.
 
-Se copian tareas, subtareas, responsables, etiquetas, comentarios e historial. Los archivos subidos en la
-versión de Claude no se copian: vuelve a subirlos o agrégalos como enlace.
+Si después sigues trabajando en el tablero de Claude y quieres pasar esos cambios, usa
+**Exportar › Respaldo completo (.json)** allá y **Exportar › Importar respaldo (.json)** aquí.
+
+> `datos-iniciales.json` contiene los nombres de las tareas. Si el repositorio es público, cualquiera puede leer
+> ese archivo; puedes borrarlo del repositorio después de la primera carga.
 
 ## Probar sin Firebase
 Si `firebase-config.js` está vacío, la app funciona en **modo local**: los datos se guardan solo en ese navegador.
